@@ -17,6 +17,12 @@ News
 <div style="background-color: #f3f3f3; padding: 15px; border-radius: 10px;">
 
   <p>
+    <strong style="color: #494e52;">12/2026:</strong>
+    <ul>
+    <li>One paper is accepted by <em>IEEE Transactions on Mobile Computing</em> as Full Paper.</li>
+    </ul>
+  </p>
+  <p>
     <strong style="color: #494e52;">11/2026:</strong>
     <ul>
     <li>One paper is accepted by <em>IEEE Transactions on Automatic Control</em> as Full Paper.</li>
