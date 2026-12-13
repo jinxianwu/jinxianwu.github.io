@@ -19,7 +19,7 @@ News
   <p>
     <strong style="color: #494e52;">12/2026:</strong>
     <ul>
-    <li>One paper is accepted by <em>IEEE Transactions on Mobile Computing</em> as Full Paper.</li>
+    <li>One paper is accepted by <em>IEEE Transactions on Mobile Computing</em>.</li>
     </ul>
   </p>
   <p>
