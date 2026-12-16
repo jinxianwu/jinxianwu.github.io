@@ -20,6 +20,7 @@ News
     <strong style="color: #494e52;">12/2026:</strong>
     <ul>
     <li>One paper is accepted by <em>IEEE Transactions on Mobile Computing</em>.</li>
+    <li>Received funding through the China Postdoctoral Science Foundation (Grant No.2026M804784).</li>
     </ul>
   </p>
   <p>
