@@ -8,7 +8,7 @@ author_profile: true
 
 Journal Papers
 ======
-**[J15]** Songshi Dou, **Jinxian Wu***, Shengyu Zhang, Zehua Guo, & Lawrence K. Yeung (2026). <a href="https://ieeexplore.ieee.org/document/11852307" target="_blank"> Vista: Mitigating the Ground Station Bottleneck in LEO Constellations via Robust Receding-Horizon Assignment. </a>  _IEEE Transactions on Mobile Computing_, doi: 10.1109/TMC.2026.3765190.
+**[J15]** Songshi Dou, **Jinxian Wu***, Shengyu Zhang, Zehua Guo, & Lawrence K. Yeung (2026). <a href="https://ieeexplore.ieee.org/document/11852307" target="_blank"> VISTA: Mitigating the Ground Station Bottleneck in LEO Constellations via Robust Receding-Horizon Assignment. </a>  _IEEE Transactions on Mobile Computing_, doi: 10.1109/TMC.2026.3765190.
 
 **[J14]** **Jinxian Wu**, Li Dai, Songshi Dou, Yunshan Deng, & Yuanqing Xia. (2026). <a href="https://ieeexplore.ieee.org/document/11805999" target="_blank"> Nonlinear Distributed Model Predictive Control with Privacy-Preserving Guarantees. </a>  _IEEE Transactions on Automatic Control_ (**Full paper**), doi: 10.1109/TAC.2026.3755689.
 
